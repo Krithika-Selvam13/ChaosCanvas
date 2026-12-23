@@ -13,3 +13,5 @@ ChaosCanvas is a sandboxed UI testing engine where you upload a screenshot or pa
 - **Interactive Canvas & Live Diff Overlay:** Renders animated SVG gaze paths, glowing rage-click heatmaps, and clickable flaw pins directly over the UI, plus a side-by-side Before vs. After live preview.
 - **2-Round Multi-Agent Debate:** 4 specialized AI agents (70-Year-Old Accessibility Advocate, Colorblind User, Rage-Clicking Gamer, Distracted Mobile User) critique independently, then debate each other to produce a single UX patch and a Usability Survival Score (0–100).
 - **One-Click Code Export:** Generates copy-pasteable Tailwind/CSS fixes and exports the audit as Markdown / GitHub Issues.
+## Tech Stack
+React + Vite + Tailwind CSS, Gemini Vision API, HTML5 Canvas/SVG overlay.
